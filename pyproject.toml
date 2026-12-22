@@ -202,7 +202,7 @@ tsdiff = [
     "gluonts>=0.12.3,<0.13.0",
     "opt-einsum>=3.3.0,<3.4.0",
     "einops>=0.8.0",
-    "black>=24.4.2",
+    "black>=26.10.1",
     "jupyter>=1.0.0",
     "rich>=13.7.1",
 ]
