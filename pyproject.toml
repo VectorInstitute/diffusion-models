@@ -121,7 +121,7 @@ synthcity = [
     "protobuf==4.25.3",
     "psutil==6.0.0",
     "py7zr==0.21.0",
-    "pyarrow==16.1.0",
+    "pyarrow==26.0.1",
     "pyarrow-hotfix==0.6",
     "pybcj==1.0.2",
     "pybind11==2.13.0",
