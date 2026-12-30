@@ -67,7 +67,7 @@ synthcity = [
     "feather-format==0.4.1",
     "fflows==0.0.3",
     "filelock==3.15.4",
-    "fonttools==4.53.0",
+    "fonttools==4.60.2",
     "formulaic==1.0.1",
     "frozenlist==1.4.1",
     "fsspec==2024.5.0",
